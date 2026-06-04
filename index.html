@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Universal Unit Converter</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Universal Unit Converter</h1>
+  </header>
+
+  <main>
+
+    <section class="category">
+      <label for="category">Select Category</label>
+      <select id="category"></select>
+    </section>
+
+    <section class="converter">
+
+      <div>
+        <label for="leftValue">Input Value</label>
+        <input type="number" id="leftValue">
+
+        <label for="leftUnit">Unit</label>
+        <select id="leftUnit"></select>
+      </div>
+
+      <div>
+        <label for="rightValue">Output Value</label>
+        <input type="number" id="rightValue">
+
+        <label for="rightUnit">Convert Unit</label>
+        <select id="rightUnit"></select>
+      </div>
+
+    </section>
+
+    <section>
+      <p id="formula"></p>
+    </section>
+
+  </main>
+
+  <script src="sript.js"></script>
+
+</body>
+
+</html>
